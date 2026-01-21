@@ -1,0 +1,181 @@
+body {
+    margin-top: 70px;
+    font-family: 'Segoe UI', sans-serif;
+}
+/* NAVBAR LUXE */
+.navbar-luxe {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+    padding: 15px 0;
+}
+
+/* LOGO */
+.luxe-brand {
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #111;
+    text-transform: uppercase;
+}
+.luxe-brand span {
+    color: #c9a24d; /* gold luxe */
+}
+
+/* LINKS */
+.navbar-luxe .nav-link {
+    color: #222;
+    font-weight: 500;
+    margin: 0 12px;
+    position: relative;
+    transition: 0.3s;
+}
+
+.navbar-luxe .nav-link:hover,
+.navbar-luxe .nav-link.active {
+    color: #c9a24d;
+}
+
+/* underline animation */
+.navbar-luxe .nav-link::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: #c9a24d;
+    bottom: -6px;
+    left: 0;
+    transition: 0.3s;
+}
+
+.navbar-luxe .nav-link:hover::after,
+.navbar-luxe .nav-link.active::after {
+    width: 100%;
+}
+
+/* BOUTON RESERVER */
+.btn-reserve {
+    background: linear-gradient(135deg, #c9a24d, #c9a24d);
+    color: #111;
+    padding: 8px 22px;
+    border-radius: 30px;
+    font-weight: 600;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-reserve:hover {
+    background: #111;
+    color: #fff;
+}
+
+/* HERO */
+.mum {
+    height: 80vh;
+    background: url('https://images.squarespace-cdn.com/content/v1/52e72f94e4b001f05e5e6d22/1697074562431-CV14C5LGBBTMJ6HHU2X2/Miavana-Piazza-32-Pool.jpg') center/cover no-repeat;
+}
+
+
+.baba {
+    background: rgba(0,0,0,0.5);
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+/* CARDS */
+.travel-card {
+    height: 280px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    position: relative;
+    color: white;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    transition: 0.4s;
+}
+.travel-card:hover {
+    transform: scale(1.05);
+}
+
+.travel-card h5 {
+    font-weight: bold;
+}
+
+.price {
+    background: #c9a24d;
+    color: black;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    width: fit-content;
+    margin-bottom: 5px;
+}
+
+
+
+.offer-card {
+    height: 300px;
+    border-radius: 18px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    color: white;
+    transition: 0.4s;
+}
+
+.offer-card:hover {
+    transform: translateY(-10px);
+}
+
+.offer-card h5 {
+    font-weight: bold;
+    font-size: 22px;
+}
+
+.offer-card .price {
+    background: #c9a24d;
+    color: black;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 14px;
+    width: fit-content;
+    margin-bottom: 8px;
+}
+
+.card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    120deg,
+    rgba(255, 215, 0, 0.15),
+    rgba(255, 255, 255, 0.05)
+  );
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.card:hover::after {
+  opacity: 1;
+}
+
+
+
+
+
+/* FOOTER */
+.footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
